@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "369305164802",
+    "project_id": "digimon-app-d9976",
+    "storage_bucket": "digimon-app-d9976.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369305164802:android:7d255558daf91d09501b1b",
+        "android_client_info": {
+          "package_name": "com.example.digimon_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeKsBIGKYgP6HnUMYjHws6xdTa-rLyTQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369305164802:android:7c9d9acb8da5a446501b1b",
+        "android_client_info": {
+          "package_name": "com.example.digimonapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeKsBIGKYgP6HnUMYjHws6xdTa-rLyTQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
